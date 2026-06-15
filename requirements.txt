@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib[argon2]
+python-jose
+pydantic
+requests
+google-generativeai
+email-validator
